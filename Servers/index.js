@@ -6,7 +6,7 @@ const myserver=http.createServer((req,res)=>{
         if (err) throw err;
     });
     console.log("Request has been made from browser");
-    console.log(req);
+   
     res.end("Hello World");
 });
 myserver.listen(8000,"localhost",()=>{
